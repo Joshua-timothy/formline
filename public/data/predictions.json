@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:39:52.705Z",
+  "generatedAt": "2026-12-18T11:16:43.841Z",
   "season": "2026-27",
   "source": "OpenFootball public match data, calibrated with football-data.co.uk public pre-match odds when a fixture is matched",
   "methodology": "Opponent-adjusted Poisson attack and defence ratings use time-decayed results, current-season weighting, and strong small-sample regularisation. A team-specific home edge is fitted with heavy shrinkage toward league average. Established clubs retain their multi-season evidence, while promoted teams receive a conservative division-transition prior until enough top-flight matches are played. Residual form is opponent-adjusted, rest accounts non-linearly for short turnaround and 10/21-day congestion, and season-regressed Elo plus ensemble weights adapt to matchweek evidence. Final 1X2 probabilities combine the low-score-corrected Poisson forecast with normalized public pre-match market probabilities only when matching odds are available; the blend weight is selected from out-of-sample historical results and shrunk to prevent overfitting. Fixtures without a reliable market match use the statistical model alone.",
@@ -279,21 +279,21 @@
         "away": 1.57
       },
       "oneXTwo": {
-        "home": 39.6,
+        "home": 39.7,
         "draw": 24.5,
         "away": 35.9
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4963678542448429,
-          "form": 0.2500034558585824,
-          "current": 0.10129661482377815,
-          "elo": 0.15233207507279653
+          "strength": 0.4972852971172942,
+          "form": 0.24961670346889622,
+          "current": 0.10048436707390535,
+          "elo": 0.15261363233990416
         },
         "stage": 0.648,
         "matchupReliability": 0.441,
-        "currentFormEvidence": 0.19,
+        "currentFormEvidence": 0.186,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -315,7 +315,7 @@
             "away": 1.59
           },
           "form": {
-            "home": 1.36,
+            "home": 1.37,
             "away": 1.6
           },
           "current": {
@@ -350,7 +350,7 @@
         {
           "name": "Match result (1X2)",
           "selection": "Home",
-          "probability": 39.6
+          "probability": 39.7
         },
         {
           "name": "Double chance",
@@ -365,7 +365,7 @@
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 83.9
+          "probability": 84
         },
         {
           "name": "Over / Under 2.5",
@@ -478,22 +478,22 @@
         "away": 1.13
       },
       "oneXTwo": {
-        "home": 47.8,
+        "home": 47.9,
         "draw": 26.2,
-        "away": 26
+        "away": 25.9
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4500493190974776,
-          "form": 0.25297293029443446,
-          "current": 0.160979977779317,
-          "elo": 0.1359977728287709
+          "strength": 0.4512262674317991,
+          "form": 0.2525157426950593,
+          "current": 0.15990456190745544,
+          "elo": 0.13635342796568622
         },
         "stage": 0.6,
         "matchupReliability": 0.617,
-        "currentFormEvidence": 0.329,
-        "currentXgEvidence": 0.265,
+        "currentFormEvidence": 0.325,
+        "currentXgEvidence": 0.262,
         "currentXgSignal": {
           "home": {
             "attack": 0,
@@ -502,10 +502,10 @@
             "reliability": 0
           },
           "away": {
-            "attack": 0.076,
-            "defense": 0.14,
+            "attack": 0.075,
+            "defense": 0.139,
             "games": 5,
-            "reliability": 0.53
+            "reliability": 0.524
           }
         },
         "componentXg": {
@@ -519,7 +519,7 @@
           },
           "current": {
             "home": 1.48,
-            "away": 1.15
+            "away": 1.14
           },
           "elo": {
             "home": 1.92,
@@ -549,22 +549,22 @@
         {
           "name": "Match result (1X2)",
           "selection": "Home",
-          "probability": 47.8
+          "probability": 47.9
         },
         {
           "name": "Double chance",
           "selection": "1X",
-          "probability": 74
+          "probability": 74.1
         },
         {
           "name": "Draw no bet",
           "selection": "Home",
-          "probability": 64.8
+          "probability": 64.9
         },
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 76.5
+          "probability": 76.6
         },
         {
           "name": "Over / Under 2.5",
@@ -574,7 +574,7 @@
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 70.6
+          "probability": 70.5
         },
         {
           "name": "Both teams to score",
@@ -584,17 +584,17 @@
         {
           "name": "Correct score",
           "selection": "1-1",
-          "probability": 12.5
+          "probability": 12.4
         },
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 52.2
+          "probability": 52.1
         },
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 67.7
+          "probability": 67.6
         }
       ]
     },
@@ -684,14 +684,14 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5222927058542453,
-          "form": 0.22762974650035425,
-          "current": 0.09224896809475576,
-          "elo": 0.15782857955064467
+          "strength": 0.5231314326838293,
+          "form": 0.2272684772329197,
+          "current": 0.09151806057502396,
+          "elo": 0.15808202950822692
         },
         "stage": 0.6,
         "matchupReliability": 0.404,
-        "currentFormEvidence": 0.162,
+        "currentFormEvidence": 0.159,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -717,7 +717,7 @@
             "away": 1.18
           },
           "current": {
-            "home": 2.19,
+            "home": 2.18,
             "away": 1.11
           },
           "elo": {
@@ -763,17 +763,17 @@
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 84
+          "probability": 83.9
         },
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 62.9
+          "probability": 62.8
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 59.3
+          "probability": 59.4
         },
         {
           "name": "Both teams to score",
@@ -793,7 +793,7 @@
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 65.7
+          "probability": 65.6
         }
       ]
     },
@@ -876,22 +876,22 @@
         "away": 1.1
       },
       "oneXTwo": {
-        "home": 44.6,
+        "home": 44.7,
         "draw": 27.6,
         "away": 27.8
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.45153802883771893,
-          "form": 0.25242158729500913,
-          "current": 0.15959274654483324,
-          "elo": 0.1364476373224387
+          "strength": 0.4527189573640323,
+          "form": 0.25196324735099246,
+          "current": 0.15851330007467068,
+          "elo": 0.13680449521030452
         },
         "stage": 0.6,
         "matchupReliability": 0.624,
-        "currentFormEvidence": 0.324,
-        "currentXgEvidence": 0.26,
+        "currentFormEvidence": 0.32,
+        "currentXgEvidence": 0.257,
         "currentXgSignal": {
           "home": {
             "attack": 0,
@@ -903,7 +903,7 @@
             "attack": -0.033,
             "defense": 0.071,
             "games": 5,
-            "reliability": 0.52
+            "reliability": 0.514
           }
         },
         "componentXg": {
@@ -947,7 +947,7 @@
         {
           "name": "Match result (1X2)",
           "selection": "Home",
-          "probability": 44.6
+          "probability": 44.7
         },
         {
           "name": "Double chance",
@@ -962,7 +962,7 @@
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 73.3
+          "probability": 73.4
         },
         {
           "name": "Over / Under 2.5",
@@ -972,7 +972,7 @@
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 74.4
+          "probability": 74.3
         },
         {
           "name": "Both teams to score",
@@ -987,7 +987,7 @@
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 57.1
+          "probability": 57
         },
         {
           "name": "Away team goals",
@@ -1082,21 +1082,21 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.45897719696092015,
-          "form": 0.24966592566368678,
-          "current": 0.1526612413258748,
-          "elo": 0.13869563604951826
+          "strength": 0.4601907257875089,
+          "form": 0.24919544686170927,
+          "current": 0.15155148211923294,
+          "elo": 0.13906234523154867
         },
         "stage": 0.6,
         "matchupReliability": 0.617,
-        "currentFormEvidence": 0.302,
-        "currentXgEvidence": 0.235,
+        "currentFormEvidence": 0.298,
+        "currentXgEvidence": 0.233,
         "currentXgSignal": {
           "home": {
-            "attack": 0.012,
-            "defense": 0.154,
+            "attack": 0.011,
+            "defense": 0.152,
             "games": 5,
-            "reliability": 0.471
+            "reliability": 0.465
           },
           "away": {
             "attack": 0,
@@ -1116,7 +1116,7 @@
           },
           "current": {
             "home": 1.78,
-            "away": 1.23
+            "away": 1.24
           },
           "elo": {
             "home": 1.84,
@@ -1156,7 +1156,7 @@
         {
           "name": "Draw no bet",
           "selection": "Home",
-          "probability": 65.1
+          "probability": 65
         },
         {
           "name": "Over / Under 1.5",
@@ -1281,14 +1281,14 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5223139664598156,
-          "form": 0.2276205888066587,
-          "current": 0.09223044056476949,
-          "elo": 0.1578350041687562
+          "strength": 0.52315246355629,
+          "form": 0.22725941849338815,
+          "current": 0.09149973324568886,
+          "elo": 0.15808838470463302
         },
         "stage": 0.6,
         "matchupReliability": 0.404,
-        "currentFormEvidence": 0.162,
+        "currentFormEvidence": 0.159,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -1469,38 +1469,38 @@
         ]
       },
       "xg": {
-        "home": 1.5,
+        "home": 1.51,
         "away": 1.31
       },
       "oneXTwo": {
-        "home": 41,
+        "home": 41.1,
         "draw": 26.5,
-        "away": 32.5
+        "away": 32.4
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4130169997340728,
-          "form": 0.2656667491658405,
-          "current": 0.19650905837530652,
-          "elo": 0.12480719272478015
+          "strength": 0.41444734994179194,
+          "form": 0.26513760092380895,
+          "current": 0.19517562724192436,
+          "elo": 0.12523942189247464
         },
         "stage": 0.6,
         "matchupReliability": 0.65,
-        "currentFormEvidence": 0.431,
-        "currentXgEvidence": 0.451,
+        "currentFormEvidence": 0.425,
+        "currentXgEvidence": 0.446,
         "currentXgSignal": {
           "home": {
-            "attack": -0.238,
+            "attack": -0.235,
             "defense": 0.033,
             "games": 5,
-            "reliability": 0.45
+            "reliability": 0.444
           },
           "away": {
-            "attack": -0.056,
-            "defense": 0.101,
+            "attack": -0.055,
+            "defense": 0.1,
             "games": 5,
-            "reliability": 0.453
+            "reliability": 0.447
           }
         },
         "componentXg": {
@@ -1509,11 +1509,11 @@
             "away": 1.33
           },
           "form": {
-            "home": 1.15,
+            "home": 1.16,
             "away": 1.39
           },
           "current": {
-            "home": 1.27,
+            "home": 1.28,
             "away": 1.32
           },
           "elo": {
@@ -1544,7 +1544,7 @@
         {
           "name": "Match result (1X2)",
           "selection": "Home",
-          "probability": 41
+          "probability": 41.1
         },
         {
           "name": "Double chance",
@@ -1554,22 +1554,22 @@
         {
           "name": "Draw no bet",
           "selection": "Home",
-          "probability": 55.8
+          "probability": 56
         },
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 77.8
+          "probability": 77.9
         },
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 53.3
+          "probability": 53.4
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 68.9
+          "probability": 68.8
         },
         {
           "name": "Both teams to score",
@@ -1584,7 +1584,7 @@
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 55.8
+          "probability": 55.6
         },
         {
           "name": "Away team goals",
@@ -1668,7 +1668,7 @@
         ]
       },
       "xg": {
-        "home": 1.96,
+        "home": 1.95,
         "away": 1.11
       },
       "oneXTwo": {
@@ -1679,21 +1679,21 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4599955264009349,
-          "form": 0.24928428152813906,
-          "current": 0.15171683300090483,
-          "elo": 0.1390033590700212
+          "strength": 0.46121007589074065,
+          "form": 0.24881356426245818,
+          "current": 0.15060598316649865,
+          "elo": 0.13937037668030255
         },
         "stage": 0.6,
         "matchupReliability": 0.446,
-        "currentFormEvidence": 0.299,
-        "currentXgEvidence": 0.232,
+        "currentFormEvidence": 0.295,
+        "currentXgEvidence": 0.229,
         "currentXgSignal": {
           "home": {
-            "attack": 0.118,
+            "attack": 0.117,
             "defense": 0.058,
             "games": 5,
-            "reliability": 0.465
+            "reliability": 0.459
           },
           "away": {
             "attack": 0,
@@ -1753,12 +1753,12 @@
         {
           "name": "Draw no bet",
           "selection": "Home",
-          "probability": 73.3
+          "probability": 73.2
         },
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 81.7
+          "probability": 81.6
         },
         {
           "name": "Over / Under 2.5",
@@ -1788,7 +1788,7 @@
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 67
+          "probability": 67.1
         }
       ]
     },
@@ -1867,32 +1867,32 @@
         ]
       },
       "xg": {
-        "home": 2.01,
+        "home": 2,
         "away": 1.16
       },
       "oneXTwo": {
-        "home": 56.3,
-        "draw": 22.6,
+        "home": 56.2,
+        "draw": 22.7,
         "away": 21.1
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.45588908459147376,
-          "form": 0.2508284931474562,
-          "current": 0.15551996483591213,
-          "elo": 0.1377624574251579
+          "strength": 0.45709300706430805,
+          "form": 0.25036150187423684,
+          "current": 0.1544192273421507,
+          "elo": 0.13812626371930434
         },
         "stage": 0.6,
         "matchupReliability": 0.617,
-        "currentFormEvidence": 0.312,
-        "currentXgEvidence": 0.245,
+        "currentFormEvidence": 0.308,
+        "currentXgEvidence": 0.242,
         "currentXgSignal": {
           "home": {
-            "attack": 0.236,
-            "defense": -0.028,
+            "attack": 0.233,
+            "defense": -0.027,
             "games": 5,
-            "reliability": 0.489
+            "reliability": 0.483
           },
           "away": {
             "attack": 0,
@@ -1907,11 +1907,11 @@
             "away": 1.16
           },
           "form": {
-            "home": 2.24,
+            "home": 2.23,
             "away": 1.25
           },
           "current": {
-            "home": 2.17,
+            "home": 2.16,
             "away": 1.25
           },
           "elo": {
@@ -1942,7 +1942,7 @@
         {
           "name": "Match result (1X2)",
           "selection": "Home",
-          "probability": 56.3
+          "probability": 56.2
         },
         {
           "name": "Double chance",
@@ -1957,17 +1957,17 @@
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 83.1
+          "probability": 83
         },
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 61.4
+          "probability": 61.3
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 60.9
+          "probability": 61
         },
         {
           "name": "Both teams to score",
@@ -1982,7 +1982,7 @@
         {
           "name": "Home team goals",
           "selection": "Over 1.5",
-          "probability": 59.6
+          "probability": 59.5
         },
         {
           "name": "Away team goals",
@@ -2077,21 +2077,21 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.447626187112302,
-          "form": 0.2539460304067958,
-          "current": 0.1631622417415273,
-          "elo": 0.1352655407393748
+          "strength": 0.44878578145825593,
+          "form": 0.2534957731345525,
+          "current": 0.16210249363119789,
+          "elo": 0.1356159517759937
         },
         "stage": 0.6,
         "matchupReliability": 0.63,
-        "currentFormEvidence": 0.338,
-        "currentXgEvidence": 0.27,
+        "currentFormEvidence": 0.334,
+        "currentXgEvidence": 0.267,
         "currentXgSignal": {
           "home": {
             "attack": 0.027,
             "defense": -0.054,
             "games": 5,
-            "reliability": 0.539
+            "reliability": 0.533
           },
           "away": {
             "attack": 0,
@@ -2156,7 +2156,7 @@
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 77.1
+          "probability": 77.2
         },
         {
           "name": "Over / Under 2.5",
@@ -2265,8 +2265,8 @@
         ]
       },
       "xg": {
-        "home": 1.94,
-        "away": 1.38
+        "home": 1.93,
+        "away": 1.37
       },
       "oneXTwo": {
         "home": 50,
@@ -2276,27 +2276,27 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4022493780460574,
-          "form": 0.26961708153242825,
-          "current": 0.20658015234900975,
-          "elo": 0.1215533880725045
+          "strength": 0.4036252183296986,
+          "form": 0.2691075114322422,
+          "current": 0.20529812503316175,
+          "elo": 0.12196914520489732
         },
         "stage": 0.6,
         "matchupReliability": 0.673,
-        "currentFormEvidence": 0.469,
-        "currentXgEvidence": 0.499,
+        "currentFormEvidence": 0.464,
+        "currentXgEvidence": 0.493,
         "currentXgSignal": {
           "home": {
             "attack": 0.038,
-            "defense": -0.109,
+            "defense": -0.108,
             "games": 5,
-            "reliability": 0.486
+            "reliability": 0.48
           },
           "away": {
             "attack": 0.011,
-            "defense": -0.106,
+            "defense": -0.105,
             "games": 5,
-            "reliability": 0.512
+            "reliability": 0.506
           }
         },
         "componentXg": {
@@ -2306,10 +2306,10 @@
           },
           "form": {
             "home": 2.03,
-            "away": 1.61
+            "away": 1.6
           },
           "current": {
-            "home": 2.06,
+            "home": 2.05,
             "away": 1.46
           },
           "elo": {
@@ -2355,22 +2355,22 @@
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 84.9
+          "probability": 84.8
         },
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 64.3
+          "probability": 64.2
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 57.8
+          "probability": 57.9
         },
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 64.5
+          "probability": 64.4
         },
         {
           "name": "Correct score",
@@ -2385,7 +2385,7 @@
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 74.7
+          "probability": 74.6
         }
       ]
     },
@@ -2475,14 +2475,14 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.49828703210093245,
-          "form": 0.24919441734036696,
-          "current": 0.09959749224947632,
-          "elo": 0.1529210583092244
+          "strength": 0.4991862635825846,
+          "form": 0.24881534204875688,
+          "current": 0.09880136775004535,
+          "elo": 0.15319702661861312
         },
         "stage": 0.648,
         "matchupReliability": 0.615,
-        "currentFormEvidence": 0.183,
+        "currentFormEvidence": 0.18,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -2504,8 +2504,8 @@
             "away": 1.85
           },
           "form": {
-            "home": 1.73,
-            "away": 1.96
+            "home": 1.72,
+            "away": 1.95
           },
           "current": {
             "home": 1.62,
@@ -2559,7 +2559,7 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 68.6
+          "probability": 68.5
         },
         {
           "name": "Over / Under 3.5",
@@ -2579,7 +2579,7 @@
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 51.3
+          "probability": 51.4
         },
         {
           "name": "Away team goals",
@@ -2674,15 +2674,15 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.46503951357202156,
-          "form": 0.2596608502265061,
-          "current": 0.13258202568851085,
-          "elo": 0.14271761051296158
+          "strength": 0.46625152334970704,
+          "form": 0.2592002264210924,
+          "current": 0.13145868177644807,
+          "elo": 0.1430895684527525
         },
         "stage": 0.648,
         "matchupReliability": 0.64,
-        "currentFormEvidence": 0.242,
-        "currentXgEvidence": 0.147,
+        "currentFormEvidence": 0.238,
+        "currentXgEvidence": 0.144,
         "currentXgSignal": {
           "home": {
             "attack": 0,
@@ -2694,7 +2694,7 @@
             "attack": -0.017,
             "defense": -0.021,
             "games": 5,
-            "reliability": 0.294
+            "reliability": 0.289
           }
         },
         "componentXg": {
@@ -2748,7 +2748,7 @@
         {
           "name": "Draw no bet",
           "selection": "Home",
-          "probability": 50.8
+          "probability": 50.9
         },
         {
           "name": "Over / Under 1.5",
@@ -2758,7 +2758,7 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 69.8
+          "probability": 69.9
         },
         {
           "name": "Over / Under 3.5",
@@ -2873,27 +2873,27 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4204087265859328,
-          "form": 0.27450992714410255,
-          "current": 0.17606063481197134,
-          "elo": 0.1290207114579932
+          "strength": 0.4218574962002797,
+          "form": 0.27398903364139593,
+          "current": 0.1746881407022709,
+          "elo": 0.1294653294560536
         },
         "stage": 0.648,
         "matchupReliability": 0.642,
-        "currentFormEvidence": 0.352,
-        "currentXgEvidence": 0.344,
+        "currentFormEvidence": 0.348,
+        "currentXgEvidence": 0.339,
         "currentXgSignal": {
           "home": {
-            "attack": -0.317,
-            "defense": 0.069,
+            "attack": -0.312,
+            "defense": 0.068,
             "games": 4,
-            "reliability": 0.288
+            "reliability": 0.283
           },
           "away": {
             "attack": 0.012,
-            "defense": -0.301,
+            "defense": -0.297,
             "games": 4,
-            "reliability": 0.4
+            "reliability": 0.394
           }
         },
         "componentXg": {
@@ -2903,7 +2903,7 @@
           },
           "form": {
             "home": 1.51,
-            "away": 2.03
+            "away": 2.04
           },
           "current": {
             "home": 1.5,
@@ -3072,21 +3072,21 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5278759474304238,
-          "form": 0.20293906200783116,
-          "current": 0.1169555263828853,
-          "elo": 0.15222946417885966
+          "strength": 0.5290634298767679,
+          "form": 0.2024289994473351,
+          "current": 0.11593565896289837,
+          "elo": 0.1525719117129985
         },
         "stage": 0.38,
         "matchupReliability": 0.393,
-        "currentFormEvidence": 0.205,
-        "currentXgEvidence": 0.101,
+        "currentFormEvidence": 0.201,
+        "currentXgEvidence": 0.099,
         "currentXgSignal": {
           "home": {
-            "attack": -0.186,
-            "defense": 0.062,
+            "attack": -0.182,
+            "defense": 0.06,
             "games": 3,
-            "reliability": 0.201
+            "reliability": 0.197
           },
           "away": {
             "attack": 0,
@@ -3101,11 +3101,11 @@
             "away": 1.49
           },
           "form": {
-            "home": 1.94,
-            "away": 1.45
+            "home": 1.95,
+            "away": 1.46
           },
           "current": {
-            "home": 2.14,
+            "home": 2.15,
             "away": 1.47
           },
           "elo": {
@@ -3146,12 +3146,12 @@
         {
           "name": "Draw no bet",
           "selection": "Home",
-          "probability": 68.8
+          "probability": 68.9
         },
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 88.3
+          "probability": 88.4
         },
         {
           "name": "Over / Under 2.5",
@@ -3260,7 +3260,7 @@
         ]
       },
       "xg": {
-        "home": 2.84,
+        "home": 2.83,
         "away": 1.16
       },
       "oneXTwo": {
@@ -3271,14 +3271,14 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.560659438544217,
-          "form": 0.1901698929573418,
-          "current": 0.08748706398517478,
-          "elo": 0.16168360451326638
+          "strength": 0.5614754550594194,
+          "form": 0.1897915059025834,
+          "current": 0.08681411075694957,
+          "elo": 0.16191892828104756
         },
         "stage": 0.38,
         "matchupReliability": 0.534,
-        "currentFormEvidence": 0.141,
+        "currentFormEvidence": 0.139,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -3301,7 +3301,7 @@
           },
           "form": {
             "home": 2.85,
-            "away": 1.35
+            "away": 1.34
           },
           "current": {
             "home": 2.84,
@@ -3464,14 +3464,14 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5602047026236355,
-          "form": 0.19038075411330624,
-          "current": 0.08786207601010826,
-          "elo": 0.16155246725294992
+          "strength": 0.5610261688313735,
+          "form": 0.18999984003480583,
+          "current": 0.08718462852457796,
+          "elo": 0.16178936260924281
         },
         "stage": 0.38,
         "matchupReliability": 0.373,
-        "currentFormEvidence": 0.143,
+        "currentFormEvidence": 0.14,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -3498,7 +3498,7 @@
           },
           "current": {
             "home": 2.14,
-            "away": 1.32
+            "away": 1.33
           },
           "elo": {
             "home": 2.38,
@@ -3543,7 +3543,7 @@
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 86.8
+          "probability": 86.9
         },
         {
           "name": "Over / Under 2.5",
@@ -3553,7 +3553,7 @@
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 53.9
+          "probability": 53.8
         },
         {
           "name": "Both teams to score",
@@ -3663,14 +3663,14 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5604241020331974,
-          "form": 0.19027901855421747,
-          "current": 0.08768114150917027,
-          "elo": 0.16161573790341494
+          "strength": 0.5612429442872802,
+          "form": 0.18989932120365918,
+          "current": 0.08700585794808258,
+          "elo": 0.16185187656097796
         },
         "stage": 0.38,
         "matchupReliability": 0.534,
-        "currentFormEvidence": 0.142,
+        "currentFormEvidence": 0.139,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -3747,7 +3747,7 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 74.2
+          "probability": 74.1
         },
         {
           "name": "Over / Under 3.5",
@@ -3862,21 +3862,21 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5079945111846649,
-          "form": 0.21075158172024339,
-          "current": 0.13475787404059092,
-          "elo": 0.14649603305450076
+          "strength": 0.5092695215997445,
+          "form": 0.2102118889749745,
+          "current": 0.13365486742178614,
+          "elo": 0.14686372200349498
         },
         "stage": 0.38,
         "matchupReliability": 0.574,
-        "currentFormEvidence": 0.248,
-        "currentXgEvidence": 0.165,
+        "currentFormEvidence": 0.245,
+        "currentXgEvidence": 0.162,
         "currentXgSignal": {
           "home": {
-            "attack": -0.056,
-            "defense": -0.075,
+            "attack": -0.055,
+            "defense": -0.074,
             "games": 3,
-            "reliability": 0.33
+            "reliability": 0.325
           },
           "away": {
             "attack": 0,
@@ -3936,7 +3936,7 @@
         {
           "name": "Draw no bet",
           "selection": "Home",
-          "probability": 74.9
+          "probability": 75
         },
         {
           "name": "Over / Under 1.5",
@@ -3956,7 +3956,7 @@
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 66.1
+          "probability": 66
         },
         {
           "name": "Correct score",
@@ -4050,7 +4050,7 @@
         ]
       },
       "xg": {
-        "home": 2.17,
+        "home": 2.16,
         "away": 1.47
       },
       "oneXTwo": {
@@ -4061,21 +4061,21 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5027142308528553,
-          "form": 0.2128646227513793,
-          "current": 0.13944784656966489,
-          "elo": 0.14497329982610055
+          "strength": 0.503996755247534,
+          "form": 0.21232259409684287,
+          "current": 0.13833749499057288,
+          "elo": 0.14534315566505027
         },
         "stage": 0.38,
         "matchupReliability": 0.574,
-        "currentFormEvidence": 0.261,
-        "currentXgEvidence": 0.181,
+        "currentFormEvidence": 0.258,
+        "currentXgEvidence": 0.178,
         "currentXgSignal": {
           "home": {
-            "attack": 0.096,
-            "defense": -0.078,
+            "attack": 0.095,
+            "defense": -0.077,
             "games": 3,
-            "reliability": 0.362
+            "reliability": 0.357
           },
           "away": {
             "attack": 0,
@@ -4090,11 +4090,11 @@
             "away": 1.4
           },
           "form": {
-            "home": 2.51,
-            "away": 1.6
+            "home": 2.5,
+            "away": 1.59
           },
           "current": {
-            "home": 2.23,
+            "home": 2.22,
             "away": 1.52
           },
           "elo": {
@@ -4135,7 +4135,7 @@
         {
           "name": "Draw no bet",
           "selection": "Home",
-          "probability": 67.5
+          "probability": 67.4
         },
         {
           "name": "Over / Under 1.5",
@@ -4145,17 +4145,17 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 70.5
+          "probability": 70.4
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 50.6
+          "probability": 50.8
         },
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 68.8
+          "probability": 68.7
         },
         {
           "name": "Correct score",
@@ -4165,7 +4165,7 @@
         {
           "name": "Home team goals",
           "selection": "Over 1.5",
-          "probability": 63.7
+          "probability": 63.6
         },
         {
           "name": "Away team goals",
@@ -4260,14 +4260,14 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.560644527164324,
-          "form": 0.19017680736779177,
-          "current": 0.08749936111525645,
-          "elo": 0.16167930435262767
+          "strength": 0.561460722636932,
+          "form": 0.18979833733044135,
+          "current": 0.0868262603042784,
+          "elo": 0.1619146797283483
         },
         "stage": 0.38,
         "matchupReliability": 0.534,
-        "currentFormEvidence": 0.141,
+        "currentFormEvidence": 0.139,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -4459,14 +4459,14 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.560752082046795,
-          "form": 0.19012693414286938,
-          "current": 0.08741066265876465,
-          "elo": 0.16171032115157086
+          "strength": 0.5615669781113671,
+          "form": 0.18974906664133834,
+          "current": 0.08673863344476562,
+          "elo": 0.16194532180252894
         },
         "stage": 0.38,
         "matchupReliability": 0.534,
-        "currentFormEvidence": 0.141,
+        "currentFormEvidence": 0.138,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -4488,12 +4488,12 @@
             "away": 1.91
           },
           "form": {
-            "home": 1.85,
+            "home": 1.86,
             "away": 1.78
           },
           "current": {
-            "home": 2,
-            "away": 1.87
+            "home": 2.01,
+            "away": 1.88
           },
           "elo": {
             "home": 2.08,
@@ -4641,7 +4641,7 @@
         ]
       },
       "xg": {
-        "home": 2.52,
+        "home": 2.51,
         "away": 1.28
       },
       "oneXTwo": {
@@ -4652,21 +4652,21 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5204979071033808,
-          "form": 0.20584719849336536,
-          "current": 0.12355311785847375,
-          "elo": 0.15010177654478005
+          "strength": 0.5217306973023994,
+          "form": 0.2053211963416361,
+          "current": 0.12249081637596343,
+          "elo": 0.15045728998000107
         },
         "stage": 0.38,
         "matchupReliability": 0.402,
-        "currentFormEvidence": 0.221,
-        "currentXgEvidence": 0.123,
+        "currentFormEvidence": 0.217,
+        "currentXgEvidence": 0.121,
         "currentXgSignal": {
           "home": {
-            "attack": -0.008,
+            "attack": -0.007,
             "defense": -0.013,
             "games": 3,
-            "reliability": 0.247
+            "reliability": 0.243
           },
           "away": {
             "attack": 0,
@@ -4726,7 +4726,7 @@
         {
           "name": "Draw no bet",
           "selection": "Home",
-          "probability": 78.5
+          "probability": 78.4
         },
         {
           "name": "Over / Under 1.5",
@@ -4851,14 +4851,14 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.49811412186554355,
-          "form": 0.2492673084693362,
-          "current": 0.09975057638565721,
-          "elo": 0.152867993279463
+          "strength": 0.49901503638414774,
+          "form": 0.24888752368552494,
+          "current": 0.098952961828351,
+          "elo": 0.15314447810197626
         },
         "stage": 0.648,
         "matchupReliability": 0.441,
-        "currentFormEvidence": 0.184,
+        "currentFormEvidence": 0.18,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -4945,7 +4945,7 @@
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 68.7
+          "probability": 68.8
         },
         {
           "name": "Correct score",
@@ -4955,7 +4955,7 @@
         {
           "name": "Home team goals",
           "selection": "Over 1.5",
-          "probability": 56.9
+          "probability": 57
         },
         {
           "name": "Away team goals",
@@ -5050,15 +5050,15 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.45685393344431696,
-          "form": 0.2625732826410943,
-          "current": 0.1403672748519214,
-          "elo": 0.14020550906266738
+          "strength": 0.45808716555525886,
+          "form": 0.26210613159888724,
+          "current": 0.13922272284696524,
+          "elo": 0.14058397999888866
         },
         "stage": 0.648,
         "matchupReliability": 0.466,
-        "currentFormEvidence": 0.264,
-        "currentXgEvidence": 0.172,
+        "currentFormEvidence": 0.26,
+        "currentXgEvidence": 0.169,
         "currentXgSignal": {
           "home": {
             "attack": 0,
@@ -5067,10 +5067,10 @@
             "reliability": 0
           },
           "away": {
-            "attack": -0.051,
-            "defense": 0.03,
+            "attack": -0.05,
+            "defense": 0.029,
             "games": 5,
-            "reliability": 0.344
+            "reliability": 0.339
           }
         },
         "componentXg": {
@@ -5154,7 +5154,7 @@
         {
           "name": "Home team goals",
           "selection": "Over 1.5",
-          "probability": 52
+          "probability": 52.1
         },
         {
           "name": "Away team goals",
@@ -5249,14 +5249,14 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4977273483969286,
-          "form": 0.24943035465754673,
-          "current": 0.10009300193500356,
-          "elo": 0.15274929501052117
+          "strength": 0.49863193372264025,
+          "form": 0.24904902242760707,
+          "current": 0.09929213746982533,
+          "elo": 0.15302690637992722
         },
         "stage": 0.648,
         "matchupReliability": 0.615,
-        "currentFormEvidence": 0.185,
+        "currentFormEvidence": 0.182,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -5278,7 +5278,7 @@
             "away": 1.71
           },
           "form": {
-            "home": 2.36,
+            "home": 2.35,
             "away": 1.96
           },
           "current": {
@@ -5328,17 +5328,17 @@
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 90.1
+          "probability": 90
         },
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 73.7
+          "probability": 73.6
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Over 3.5",
-          "probability": 53.4
+          "probability": 53.3
         },
         {
           "name": "Both teams to score",
@@ -5448,27 +5448,27 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4176547996324009,
-          "form": 0.2755081814580523,
-          "current": 0.17866146977188285,
-          "elo": 0.12817554913766396
+          "strength": 0.41911501543099455,
+          "form": 0.2749839207821367,
+          "current": 0.1772773838914378,
+          "elo": 0.12862367989543083
         },
         "stage": 0.648,
         "matchupReliability": 0.658,
-        "currentFormEvidence": 0.361,
-        "currentXgEvidence": 0.354,
+        "currentFormEvidence": 0.357,
+        "currentXgEvidence": 0.348,
         "currentXgSignal": {
           "home": {
-            "attack": -0.278,
-            "defense": 0.021,
+            "attack": -0.274,
+            "defense": 0.02,
             "games": 4,
-            "reliability": 0.348
+            "reliability": 0.342
           },
           "away": {
-            "attack": 0.077,
-            "defense": -0.305,
+            "attack": 0.076,
+            "defense": -0.3,
             "games": 4,
-            "reliability": 0.359
+            "reliability": 0.354
           }
         },
         "componentXg": {
@@ -5478,7 +5478,7 @@
           },
           "form": {
             "home": 1.55,
-            "away": 2.62
+            "away": 2.61
           },
           "current": {
             "home": 1.58,
@@ -5527,17 +5527,17 @@
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 91.4
+          "probability": 91.3
         },
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 76.4
+          "probability": 76.3
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Over 3.5",
-          "probability": 56.9
+          "probability": 56.8
         },
         {
           "name": "Both teams to score",
@@ -5642,19 +5642,19 @@
       "oneXTwo": {
         "home": 64.4,
         "draw": 17.9,
-        "away": 17.7
+        "away": 17.8
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4993523237716368,
-          "form": 0.24874533858927605,
-          "current": 0.09865434822550467,
-          "elo": 0.15324798941358256
+          "strength": 0.5002412858468495,
+          "form": 0.24837059241460666,
+          "current": 0.09786731562980261,
+          "elo": 0.15352080610874141
         },
         "stage": 0.648,
         "matchupReliability": 0.615,
-        "currentFormEvidence": 0.179,
+        "currentFormEvidence": 0.176,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -5681,7 +5681,7 @@
           },
           "current": {
             "home": 2.71,
-            "away": 1.45
+            "away": 1.46
           },
           "elo": {
             "home": 2.53,
@@ -5716,7 +5716,7 @@
         {
           "name": "Double chance",
           "selection": "1X",
-          "probability": 82.3
+          "probability": 82.2
         },
         {
           "name": "Draw no bet",
@@ -5846,14 +5846,14 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5027407464596889,
-          "form": 0.23921850549991036,
-          "current": 0.09783733754241226,
-          "elo": 0.16020341049798847
+          "strength": 0.5036198181305305,
+          "form": 0.23885370212529705,
+          "current": 0.0970429441902128,
+          "elo": 0.1604835355539596
         },
         "stage": 0.708,
         "matchupReliability": 0.612,
-        "currentFormEvidence": 0.19,
+        "currentFormEvidence": 0.187,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -5875,8 +5875,8 @@
             "away": 1.23
           },
           "form": {
-            "home": 1.55,
-            "away": 1.37
+            "home": 1.54,
+            "away": 1.36
           },
           "current": {
             "home": 1.5,
@@ -5930,7 +5930,7 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 53.4
+          "probability": 53.3
         },
         {
           "name": "Over / Under 3.5",
@@ -6035,37 +6035,37 @@
       },
       "xg": {
         "home": 1.39,
-        "away": 1.19
+        "away": 1.2
       },
       "oneXTwo": {
-        "home": 40.5,
-        "draw": 27.9,
+        "home": 40.6,
+        "draw": 27.8,
         "away": 31.6
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4257874182670964,
-          "form": 0.2635430567018971,
-          "current": 0.1749880688652255,
-          "elo": 0.13568145616578112
+          "strength": 0.42719261813565207,
+          "form": 0.26304710802281134,
+          "current": 0.17363103656201206,
+          "elo": 0.1361292372795246
         },
         "stage": 0.708,
         "matchupReliability": 0.664,
-        "currentFormEvidence": 0.359,
-        "currentXgEvidence": 0.37,
+        "currentFormEvidence": 0.354,
+        "currentXgEvidence": 0.365,
         "currentXgSignal": {
           "home": {
-            "attack": -0.148,
-            "defense": 0.046,
+            "attack": -0.146,
+            "defense": 0.045,
             "games": 5,
-            "reliability": 0.431
+            "reliability": 0.425
           },
           "away": {
-            "attack": -0.105,
-            "defense": -0.065,
+            "attack": -0.104,
+            "defense": -0.064,
             "games": 5,
-            "reliability": 0.309
+            "reliability": 0.304
           }
         },
         "componentXg": {
@@ -6074,12 +6074,12 @@
             "away": 1.26
           },
           "form": {
-            "home": 1.11,
+            "home": 1.12,
             "away": 1.1
           },
           "current": {
-            "home": 1.24,
-            "away": 1.15
+            "home": 1.25,
+            "away": 1.16
           },
           "elo": {
             "home": 1.8,
@@ -6109,12 +6109,12 @@
         {
           "name": "Match result (1X2)",
           "selection": "Home",
-          "probability": 40.5
+          "probability": 40.6
         },
         {
           "name": "Double chance",
           "selection": "12",
-          "probability": 72.1
+          "probability": 72.2
         },
         {
           "name": "Draw no bet",
@@ -6124,22 +6124,22 @@
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 73.6
+          "probability": 73.7
         },
         {
           "name": "Over / Under 2.5",
           "selection": "Under 2.5",
-          "probability": 52.3
+          "probability": 52.2
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 74
+          "probability": 73.9
         },
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 53
+          "probability": 53.1
         },
         {
           "name": "Correct score",
@@ -6149,12 +6149,12 @@
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 59.7
+          "probability": 59.6
         },
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 69.7
+          "probability": 69.8
         }
       ]
     },
@@ -6234,7 +6234,7 @@
       },
       "xg": {
         "home": 1.78,
-        "away": 1.1
+        "away": 1.11
       },
       "oneXTwo": {
         "home": 52.6,
@@ -6244,15 +6244,15 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4625572425591344,
-          "form": 0.25198700280020064,
-          "current": 0.1380572230309729,
-          "elo": 0.14739853160969205
+          "strength": 0.4637616300987675,
+          "form": 0.2515374307738242,
+          "current": 0.13691861727837476,
+          "elo": 0.1477823218490336
         },
         "stage": 0.708,
         "matchupReliability": 0.648,
-        "currentFormEvidence": 0.273,
-        "currentXgEvidence": 0.175,
+        "currentFormEvidence": 0.269,
+        "currentXgEvidence": 0.172,
         "currentXgSignal": {
           "home": {
             "attack": 0,
@@ -6261,10 +6261,10 @@
             "reliability": 0
           },
           "away": {
-            "attack": -0.244,
-            "defense": -0.05,
+            "attack": -0.24,
+            "defense": -0.049,
             "games": 5,
-            "reliability": 0.35
+            "reliability": 0.345
           }
         },
         "componentXg": {
@@ -6274,7 +6274,7 @@
           },
           "form": {
             "home": 1.78,
-            "away": 1.01
+            "away": 1.02
           },
           "current": {
             "home": 1.8,
@@ -6318,7 +6318,7 @@
         {
           "name": "Draw no bet",
           "selection": "Home",
-          "probability": 69.8
+          "probability": 69.7
         },
         {
           "name": "Over / Under 1.5",
@@ -6328,7 +6328,7 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 55.1
+          "probability": 55.2
         },
         {
           "name": "Over / Under 3.5",
@@ -6436,28 +6436,28 @@
         "away": 1.32
       },
       "oneXTwo": {
-        "home": 40.9,
+        "home": 41,
         "draw": 26.5,
-        "away": 32.6
+        "away": 32.5
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4503143250082225,
-          "form": 0.2561988355364428,
-          "current": 0.14998963702954843,
-          "elo": 0.14349720242578626
+          "strength": 0.45151506177869827,
+          "form": 0.25575162629842496,
+          "current": 0.14885348261216974,
+          "elo": 0.14387982931070692
         },
         "stage": 0.708,
         "matchupReliability": 0.655,
-        "currentFormEvidence": 0.307,
-        "currentXgEvidence": 0.22,
+        "currentFormEvidence": 0.303,
+        "currentXgEvidence": 0.217,
         "currentXgSignal": {
           "home": {
-            "attack": -0.133,
+            "attack": -0.132,
             "defense": -0.018,
             "games": 5,
-            "reliability": 0.439
+            "reliability": 0.434
           },
           "away": {
             "attack": 0,
@@ -6472,11 +6472,11 @@
             "away": 1.3
           },
           "form": {
-            "home": 1.37,
+            "home": 1.38,
             "away": 1.42
           },
           "current": {
-            "home": 1.36,
+            "home": 1.37,
             "away": 1.38
           },
           "elo": {
@@ -6507,7 +6507,7 @@
         {
           "name": "Match result (1X2)",
           "selection": "Home",
-          "probability": 40.9
+          "probability": 41
         },
         {
           "name": "Double chance",
@@ -6527,7 +6527,7 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 53.4
+          "probability": 53.5
         },
         {
           "name": "Over / Under 3.5",
@@ -6547,7 +6547,7 @@
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 55.8
+          "probability": 55.7
         },
         {
           "name": "Away team goals",
@@ -6642,15 +6642,15 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4538856234435292,
-          "form": 0.2550112196667356,
-          "current": 0.14646792419035126,
-          "elo": 0.14463523269938403
+          "strength": 0.4550959420448033,
+          "form": 0.25456007978465284,
+          "current": 0.14532306523919392,
+          "elo": 0.1450209129313499
         },
         "stage": 0.708,
         "matchupReliability": 0.66,
-        "currentFormEvidence": 0.298,
-        "currentXgEvidence": 0.205,
+        "currentFormEvidence": 0.294,
+        "currentXgEvidence": 0.202,
         "currentXgSignal": {
           "home": {
             "attack": 0,
@@ -6659,10 +6659,10 @@
             "reliability": 0
           },
           "away": {
-            "attack": -0.128,
-            "defense": -0.043,
+            "attack": -0.127,
+            "defense": -0.042,
             "games": 5,
-            "reliability": 0.409
+            "reliability": 0.403
           }
         },
         "componentXg": {
@@ -6726,12 +6726,12 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 56.5
+          "probability": 56.6
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 65.9
+          "probability": 65.8
         },
         {
           "name": "Both teams to score",
@@ -6830,32 +6830,32 @@
         ]
       },
       "xg": {
-        "home": 3.05,
+        "home": 3.04,
         "away": 1.24
       },
       "oneXTwo": {
-        "home": 73.2,
+        "home": 73.1,
         "draw": 14.8,
-        "away": 12
+        "away": 12.1
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.44796864791216695,
-          "form": 0.2569521912553139,
-          "current": 0.15232943207653482,
-          "elo": 0.14274972875598446
+          "strength": 0.44916067067005705,
+          "form": 0.25650831529102586,
+          "current": 0.15120143520602913,
+          "elo": 0.14312957883288793
         },
         "stage": 0.708,
         "matchupReliability": 0.655,
-        "currentFormEvidence": 0.313,
-        "currentXgEvidence": 0.231,
+        "currentFormEvidence": 0.309,
+        "currentXgEvidence": 0.228,
         "currentXgSignal": {
           "home": {
-            "attack": 0.277,
-            "defense": -0.264,
+            "attack": 0.273,
+            "defense": -0.261,
             "games": 5,
-            "reliability": 0.462
+            "reliability": 0.456
           },
           "away": {
             "attack": 0,
@@ -6870,12 +6870,12 @@
             "away": 1.18
           },
           "form": {
-            "home": 3.75,
+            "home": 3.73,
             "away": 1.48
           },
           "current": {
-            "home": 3.59,
-            "away": 1.45
+            "home": 3.56,
+            "away": 1.44
           },
           "elo": {
             "home": 2.27,
@@ -6905,17 +6905,17 @@
         {
           "name": "Match result (1X2)",
           "selection": "Home",
-          "probability": 73.2
+          "probability": 73.1
         },
         {
           "name": "Double chance",
           "selection": "1X",
-          "probability": 88
+          "probability": 87.9
         },
         {
           "name": "Draw no bet",
           "selection": "Home",
-          "probability": 85.9
+          "probability": 85.8
         },
         {
           "name": "Over / Under 1.5",
@@ -6925,17 +6925,17 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 80.1
+          "probability": 79.9
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Over 3.5",
-          "probability": 62
+          "probability": 61.7
         },
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 68
+          "probability": 67.9
         },
         {
           "name": "Correct score",
@@ -6945,12 +6945,12 @@
         {
           "name": "Home team goals",
           "selection": "Over 1.5",
-          "probability": 80.8
+          "probability": 80.7
         },
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 71.1
+          "probability": 71
         }
       ]
     },
@@ -7035,19 +7035,19 @@
       "oneXTwo": {
         "home": 39.1,
         "draw": 26,
-        "away": 35
+        "away": 34.9
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5019954954437116,
-          "form": 0.23952777503341974,
-          "current": 0.09851080077919877,
-          "elo": 0.1599659287436699
+          "strength": 0.5028817662416489,
+          "form": 0.23915998411416606,
+          "current": 0.09770990177007034,
+          "elo": 0.16024834787411477
         },
         "stage": 0.708,
         "matchupReliability": 0.623,
-        "currentFormEvidence": 0.193,
+        "currentFormEvidence": 0.19,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -7134,7 +7134,7 @@
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 59.8
+          "probability": 59.7
         },
         {
           "name": "Correct score",
@@ -7229,7 +7229,7 @@
       },
       "xg": {
         "home": 1.8,
-        "away": 1.16
+        "away": 1.17
       },
       "oneXTwo": {
         "home": 51.6,
@@ -7239,15 +7239,15 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4492333433019719,
-          "form": 0.25648929436009177,
-          "current": 0.15112462563776866,
-          "elo": 0.14315273670016765
+          "strength": 0.4504317370132711,
+          "form": 0.25604292687510427,
+          "current": 0.14999071916597972,
+          "elo": 0.14353461694564495
         },
         "stage": 0.708,
         "matchupReliability": 0.457,
-        "currentFormEvidence": 0.309,
-        "currentXgEvidence": 0.228,
+        "currentFormEvidence": 0.304,
+        "currentXgEvidence": 0.225,
         "currentXgSignal": {
           "home": {
             "attack": 0,
@@ -7256,10 +7256,10 @@
             "reliability": 0
           },
           "away": {
-            "attack": -0.253,
-            "defense": 0.254,
+            "attack": -0.25,
+            "defense": 0.251,
             "games": 5,
-            "reliability": 0.455
+            "reliability": 0.449
           }
         },
         "componentXg": {
@@ -7272,8 +7272,8 @@
             "away": 1.09
           },
           "current": {
-            "home": 1.69,
-            "away": 1.15
+            "home": 1.7,
+            "away": 1.16
           },
           "elo": {
             "home": 2.03,
@@ -7323,12 +7323,12 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 56.9
+          "probability": 57
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 65.5
+          "probability": 65.4
         },
         {
           "name": "Both teams to score",
@@ -7338,12 +7338,12 @@
         {
           "name": "Correct score",
           "selection": "1-1",
-          "probability": 11.5
+          "probability": 11.4
         },
         {
           "name": "Home team goals",
           "selection": "Over 1.5",
-          "probability": 53.7
+          "probability": 53.8
         },
         {
           "name": "Away team goals",
@@ -7428,7 +7428,7 @@
       },
       "xg": {
         "home": 1.45,
-        "away": 1.77
+        "away": 1.76
       },
       "oneXTwo": {
         "home": 31.2,
@@ -7438,15 +7438,15 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.464052269311607,
-          "form": 0.251488707099415,
-          "current": 0.13658408662281052,
-          "elo": 0.14787493696616746
+          "strength": 0.4652569090470128,
+          "form": 0.2510385557613841,
+          "current": 0.135445727621367,
+          "elo": 0.1482588075702361
         },
         "stage": 0.708,
         "matchupReliability": 0.476,
-        "currentFormEvidence": 0.269,
-        "currentXgEvidence": 0.169,
+        "currentFormEvidence": 0.265,
+        "currentXgEvidence": 0.166,
         "currentXgSignal": {
           "home": {
             "attack": 0,
@@ -7455,10 +7455,10 @@
             "reliability": 0
           },
           "away": {
-            "attack": 0.11,
-            "defense": -0.246,
+            "attack": 0.109,
+            "defense": -0.243,
             "games": 5,
-            "reliability": 0.338
+            "reliability": 0.333
           }
         },
         "componentXg": {
@@ -7467,11 +7467,11 @@
             "away": 1.68
           },
           "form": {
-            "home": 1.72,
-            "away": 1.93
+            "home": 1.71,
+            "away": 1.92
           },
           "current": {
-            "home": 1.55,
+            "home": 1.54,
             "away": 1.83
           },
           "elo": {
@@ -7512,7 +7512,7 @@
         {
           "name": "Draw no bet",
           "selection": "Away",
-          "probability": 58.7
+          "probability": 58.8
         },
         {
           "name": "Over / Under 1.5",
@@ -7522,17 +7522,17 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 62.4
+          "probability": 62.3
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 59.8
+          "probability": 60
         },
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 64.1
+          "probability": 64
         },
         {
           "name": "Correct score",
@@ -7542,12 +7542,12 @@
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 57.3
+          "probability": 57.5
         },
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 82.9
+          "probability": 82.8
         }
       ]
     },
@@ -7637,21 +7637,21 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4546085349880096,
-          "form": 0.25468843720120066,
-          "current": 0.1458374320550399,
-          "elo": 0.14486559575574992
+          "strength": 0.4558162632594205,
+          "form": 0.25423852546872056,
+          "current": 0.1446947607188853,
+          "elo": 0.1452504505529737
         },
         "stage": 0.708,
         "matchupReliability": 0.476,
-        "currentFormEvidence": 0.294,
-        "currentXgEvidence": 0.205,
+        "currentFormEvidence": 0.29,
+        "currentXgEvidence": 0.202,
         "currentXgSignal": {
           "home": {
             "attack": -0.006,
-            "defense": -0.119,
+            "defense": -0.117,
             "games": 5,
-            "reliability": 0.411
+            "reliability": 0.405
           },
           "away": {
             "attack": 0,
@@ -7670,7 +7670,7 @@
             "away": 1.3
           },
           "current": {
-            "home": 2.05,
+            "home": 2.04,
             "away": 1.32
           },
           "elo": {
@@ -7726,7 +7726,7 @@
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 58.9
+          "probability": 59
         },
         {
           "name": "Both teams to score",
@@ -7741,12 +7741,12 @@
         {
           "name": "Home team goals",
           "selection": "Over 1.5",
-          "probability": 59.4
+          "probability": 59.3
         },
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 71.7
+          "probability": 71.6
         }
       ]
     },
@@ -7829,28 +7829,28 @@
         "away": 1.37
       },
       "oneXTwo": {
-        "home": 46.7,
+        "home": 46.8,
         "draw": 24.3,
-        "away": 29
+        "away": 28.9
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.46402214564573985,
-          "form": 0.24838431522720852,
-          "current": 0.14401076508206595,
-          "elo": 0.14358277404498582
+          "strength": 0.46520754850382867,
+          "form": 0.24794094382195242,
+          "current": 0.14290193339712692,
+          "elo": 0.14394957427709196
         },
         "stage": 0.692,
         "matchupReliability": 0.617,
-        "currentFormEvidence": 0.287,
-        "currentXgEvidence": 0.215,
+        "currentFormEvidence": 0.283,
+        "currentXgEvidence": 0.212,
         "currentXgSignal": {
           "home": {
-            "attack": 0.111,
-            "defense": -0.236,
+            "attack": 0.109,
+            "defense": -0.232,
             "games": 5,
-            "reliability": 0.43
+            "reliability": 0.424
           },
           "away": {
             "attack": 0,
@@ -7865,12 +7865,12 @@
             "away": 1.22
           },
           "form": {
-            "home": 1.98,
+            "home": 1.97,
             "away": 1.68
           },
           "current": {
-            "home": 1.87,
-            "away": 1.53
+            "home": 1.86,
+            "away": 1.52
           },
           "elo": {
             "home": 1.76,
@@ -7900,7 +7900,7 @@
         {
           "name": "Match result (1X2)",
           "selection": "Home",
-          "probability": 46.7
+          "probability": 46.8
         },
         {
           "name": "Double chance",
@@ -7910,42 +7910,42 @@
         {
           "name": "Draw no bet",
           "selection": "Home",
-          "probability": 61.7
+          "probability": 61.8
         },
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 83
+          "probability": 82.9
         },
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 61.2
+          "probability": 61
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 61.2
+          "probability": 61.3
         },
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 62.8
+          "probability": 62.7
         },
         {
           "name": "Correct score",
           "selection": "1-1",
-          "probability": 11
+          "probability": 11.1
         },
         {
           "name": "Home team goals",
           "selection": "Over 1.5",
-          "probability": 53.4
+          "probability": 53.3
         },
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 74.6
+          "probability": 74.5
         }
       ]
     },
@@ -8024,7 +8024,7 @@
         ]
       },
       "xg": {
-        "home": 1.45,
+        "home": 1.46,
         "away": 1.28
       },
       "oneXTwo": {
@@ -8035,21 +8035,21 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4505051815541345,
-          "form": 0.25322665198233757,
-          "current": 0.15686795831362105,
-          "elo": 0.139400208149907
+          "strength": 0.45164794640763667,
+          "form": 0.2527985513734144,
+          "current": 0.15579968735158958,
+          "elo": 0.1397538148673593
         },
         "stage": 0.692,
         "matchupReliability": 0.63,
-        "currentFormEvidence": 0.329,
-        "currentXgEvidence": 0.26,
+        "currentFormEvidence": 0.325,
+        "currentXgEvidence": 0.257,
         "currentXgSignal": {
           "home": {
-            "attack": -0.179,
-            "defense": 0.133,
+            "attack": -0.177,
+            "defense": 0.131,
             "games": 5,
-            "reliability": 0.519
+            "reliability": 0.513
           },
           "away": {
             "attack": 0,
@@ -8068,8 +8068,8 @@
             "away": 1.18
           },
           "current": {
-            "home": 1.29,
-            "away": 1.23
+            "home": 1.3,
+            "away": 1.24
           },
           "elo": {
             "home": 1.77,
@@ -8119,17 +8119,17 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 51.3
+          "probability": 51.4
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 70.8
+          "probability": 70.7
         },
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 55.9
+          "probability": 56
         },
         {
           "name": "Correct score",
@@ -8139,7 +8139,7 @@
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 57.4
+          "probability": 57.3
         },
         {
           "name": "Away team goals",
@@ -8223,38 +8223,38 @@
         ]
       },
       "xg": {
-        "home": 2.58,
+        "home": 2.56,
         "away": 1.3
       },
       "oneXTwo": {
-        "home": 64.7,
-        "draw": 18.3,
-        "away": 17
+        "home": 64.3,
+        "draw": 18.5,
+        "away": 17.2
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.39697441420944984,
-          "form": 0.2712690408754521,
-          "current": 0.20892040842476753,
-          "elo": 0.12283613649033033
+          "strength": 0.3982753081032664,
+          "form": 0.2708045824320478,
+          "current": 0.2076814362511298,
+          "elo": 0.12323867321355597
         },
         "stage": 0.692,
         "matchupReliability": 0.68,
-        "currentFormEvidence": 0.496,
-        "currentXgEvidence": 0.526,
+        "currentFormEvidence": 0.491,
+        "currentXgEvidence": 0.52,
         "currentXgSignal": {
           "home": {
-            "attack": 0.249,
+            "attack": 0.246,
             "defense": -0.033,
             "games": 5,
-            "reliability": 0.517
+            "reliability": 0.511
           },
           "away": {
-            "attack": -0.065,
-            "defense": -0.389,
+            "attack": -0.064,
+            "defense": -0.385,
             "games": 5,
-            "reliability": 0.535
+            "reliability": 0.53
           }
         },
         "componentXg": {
@@ -8263,11 +8263,11 @@
             "away": 1.27
           },
           "form": {
-            "home": 3.6,
+            "home": 3.56,
             "away": 1.39
           },
           "current": {
-            "home": 3.24,
+            "home": 3.2,
             "away": 1.36
           },
           "elo": {
@@ -8298,52 +8298,52 @@
         {
           "name": "Match result (1X2)",
           "selection": "Home",
-          "probability": 64.7
+          "probability": 64.3
         },
         {
           "name": "Double chance",
           "selection": "1X",
-          "probability": 83
+          "probability": 82.8
         },
         {
           "name": "Draw no bet",
           "selection": "Home",
-          "probability": 79.2
+          "probability": 78.9
         },
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 90.3
+          "probability": 90.1
         },
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 74.4
+          "probability": 74
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Over 3.5",
-          "probability": 54.2
+          "probability": 53.7
         },
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 67.6
+          "probability": 67.4
         },
         {
           "name": "Correct score",
           "selection": "2-1",
-          "probability": 8.9
+          "probability": 9
         },
         {
           "name": "Home team goals",
           "selection": "Over 1.5",
-          "probability": 73
+          "probability": 72.5
         },
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 72.7
+          "probability": 72.6
         }
       ]
     },
@@ -8433,27 +8433,27 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4060885254812168,
-          "form": 0.26809665590749254,
-          "current": 0.20015849478370756,
-          "elo": 0.1256563238275831
+          "strength": 0.4074323188549501,
+          "form": 0.2676175004710432,
+          "current": 0.19887804570000617,
+          "elo": 0.12607213497400027
         },
         "stage": 0.692,
         "matchupReliability": 0.499,
-        "currentFormEvidence": 0.462,
-        "currentXgEvidence": 0.481,
+        "currentFormEvidence": 0.457,
+        "currentXgEvidence": 0.475,
         "currentXgSignal": {
           "home": {
-            "attack": 0.073,
+            "attack": 0.072,
             "defense": -0.002,
             "games": 5,
-            "reliability": 0.43
+            "reliability": 0.424
           },
           "away": {
-            "attack": 0.104,
-            "defense": -0.087,
+            "attack": 0.103,
+            "defense": -0.086,
             "games": 5,
-            "reliability": 0.532
+            "reliability": 0.526
           }
         },
         "componentXg": {
@@ -8462,8 +8462,8 @@
             "away": 1.57
           },
           "form": {
-            "home": 1.74,
-            "away": 2
+            "home": 1.73,
+            "away": 1.99
           },
           "current": {
             "home": 1.61,
@@ -8512,22 +8512,22 @@
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 84.2
+          "probability": 84.1
         },
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 63.1
+          "probability": 63
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 59
+          "probability": 59.2
         },
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 65
+          "probability": 64.9
         },
         {
           "name": "Correct score",
@@ -8537,12 +8537,12 @@
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 55
+          "probability": 55.1
         },
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 82.3
+          "probability": 82.2
         }
       ]
     },
@@ -8632,14 +8632,14 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5192242055601592,
-          "form": 0.23000942695722193,
-          "current": 0.0901023722720359,
-          "elo": 0.16066399521058303
+          "strength": 0.5200315845683671,
+          "form": 0.22967238972839896,
+          "current": 0.08938220250751713,
+          "elo": 0.16091382319571693
         },
         "stage": 0.692,
         "matchupReliability": 0.574,
-        "currentFormEvidence": 0.164,
+        "currentFormEvidence": 0.161,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -8716,7 +8716,7 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 52.4
+          "probability": 52.5
         },
         {
           "name": "Over / Under 3.5",
@@ -8831,14 +8831,14 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5192295929721973,
-          "form": 0.23000717800300663,
-          "current": 0.09009756678264438,
-          "elo": 0.16066566224215167
+          "strength": 0.5200369071485408,
+          "form": 0.22967016783799343,
+          "current": 0.08937745484716014,
+          "elo": 0.16091547016630567
         },
         "stage": 0.692,
         "matchupReliability": 0.574,
-        "currentFormEvidence": 0.164,
+        "currentFormEvidence": 0.161,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -8861,10 +8861,10 @@
           },
           "form": {
             "home": 1.44,
-            "away": 1.11
+            "away": 1.12
           },
           "current": {
-            "home": 1.48,
+            "home": 1.49,
             "away": 1.25
           },
           "elo": {
@@ -8925,7 +8925,7 @@
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 56.1
+          "probability": 56.2
         },
         {
           "name": "Correct score",
@@ -8940,7 +8940,7 @@
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 71
+          "probability": 71.1
         }
       ]
     },
@@ -9024,21 +9024,21 @@
       },
       "oneXTwo": {
         "home": 47.5,
-        "draw": 26.4,
+        "draw": 26.3,
         "away": 26.1
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4592845685755153,
-          "form": 0.25015371397461916,
-          "current": 0.14844489597713917,
-          "elo": 0.14211682147272628
+          "strength": 0.46045884831627415,
+          "form": 0.24971453852570621,
+          "current": 0.14734643328900746,
+          "elo": 0.14248017986901218
         },
         "stage": 0.692,
         "matchupReliability": 0.63,
-        "currentFormEvidence": 0.303,
-        "currentXgEvidence": 0.227,
+        "currentFormEvidence": 0.299,
+        "currentXgEvidence": 0.224,
         "currentXgSignal": {
           "home": {
             "attack": 0,
@@ -9047,10 +9047,10 @@
             "reliability": 0
           },
           "away": {
-            "attack": -0.211,
-            "defense": 0.106,
+            "attack": -0.208,
+            "defense": 0.104,
             "games": 5,
-            "reliability": 0.454
+            "reliability": 0.448
           }
         },
         "componentXg": {
@@ -9060,11 +9060,11 @@
           },
           "form": {
             "home": 1.26,
-            "away": 0.88
+            "away": 0.89
           },
           "current": {
-            "home": 1.46,
-            "away": 1
+            "home": 1.47,
+            "away": 1.01
           },
           "elo": {
             "home": 1.77,
@@ -9109,37 +9109,37 @@
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 76
+          "probability": 76.1
         },
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 50.9
+          "probability": 51
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 71.2
+          "probability": 71.1
         },
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 54.3
+          "probability": 54.5
         },
         {
           "name": "Correct score",
           "selection": "1-1",
-          "probability": 12.6
+          "probability": 12.5
         },
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 52.9
+          "probability": 52.8
         },
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 67.4
+          "probability": 67.5
         }
       ]
     },
@@ -9222,28 +9222,28 @@
         "away": 1.75
       },
       "oneXTwo": {
-        "home": 25.8,
+        "home": 25.9,
         "draw": 24.9,
-        "away": 49.3
+        "away": 49.2
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.45228470160004397,
-          "form": 0.2526329633652771,
-          "current": 0.1551314884571495,
-          "elo": 0.1399508465775294
+          "strength": 0.4534350344304666,
+          "form": 0.25220235970113397,
+          "current": 0.15405581080777053,
+          "elo": 0.14030679506062876
         },
         "stage": 0.692,
         "matchupReliability": 0.63,
-        "currentFormEvidence": 0.324,
-        "currentXgEvidence": 0.251,
+        "currentFormEvidence": 0.32,
+        "currentXgEvidence": 0.248,
         "currentXgSignal": {
           "home": {
-            "attack": -0.251,
-            "defense": -0.054,
+            "attack": -0.249,
+            "defense": -0.053,
             "games": 5,
-            "reliability": 0.503
+            "reliability": 0.497
           },
           "away": {
             "attack": 0,
@@ -9259,10 +9259,10 @@
           },
           "form": {
             "home": 0.97,
-            "away": 1.89
+            "away": 1.88
           },
           "current": {
-            "home": 1.07,
+            "home": 1.08,
             "away": 1.75
           },
           "elo": {
@@ -9293,7 +9293,7 @@
         {
           "name": "Match result (1X2)",
           "selection": "Away",
-          "probability": 49.3
+          "probability": 49.2
         },
         {
           "name": "Double chance",
@@ -9303,7 +9303,7 @@
         {
           "name": "Draw no bet",
           "selection": "Away",
-          "probability": 65.6
+          "probability": 65.5
         },
         {
           "name": "Over / Under 1.5",
@@ -9323,7 +9323,7 @@
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 58.6
+          "probability": 58.7
         },
         {
           "name": "Correct score",
@@ -9333,12 +9333,12 @@
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 65.9
+          "probability": 65.8
         },
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 82.6
+          "probability": 82.5
         }
       ]
     },
@@ -9421,34 +9421,34 @@
         "away": 1.08
       },
       "oneXTwo": {
-        "home": 45.2,
+        "home": 45.1,
         "draw": 27.7,
         "away": 27.2
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.407179046557949,
-          "form": 0.26770521772798256,
-          "current": 0.19912197100608528,
-          "elo": 0.12599376470798296
+          "strength": 0.4085321879797724,
+          "form": 0.2672228514234211,
+          "current": 0.1978324921677969,
+          "elo": 0.1264124684290095
         },
         "stage": 0.692,
         "matchupReliability": 0.685,
-        "currentFormEvidence": 0.458,
-        "currentXgEvidence": 0.477,
+        "currentFormEvidence": 0.453,
+        "currentXgEvidence": 0.471,
         "currentXgSignal": {
           "home": {
-            "attack": -0.139,
-            "defense": -0.072,
+            "attack": -0.137,
+            "defense": -0.071,
             "games": 5,
-            "reliability": 0.435
+            "reliability": 0.429
           },
           "away": {
-            "attack": -0.161,
-            "defense": -0.115,
+            "attack": -0.159,
+            "defense": -0.113,
             "games": 5,
-            "reliability": 0.518
+            "reliability": 0.512
           }
         },
         "componentXg": {
@@ -9492,7 +9492,7 @@
         {
           "name": "Match result (1X2)",
           "selection": "Home",
-          "probability": 45.2
+          "probability": 45.1
         },
         {
           "name": "Double chance",
@@ -9517,12 +9517,12 @@
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 75
+          "probability": 74.9
         },
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 51.4
+          "probability": 51.5
         },
         {
           "name": "Correct score",
@@ -9622,32 +9622,32 @@
       "oneXTwo": {
         "home": 42.4,
         "draw": 26.1,
-        "away": 31.5
+        "away": 31.4
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.40146212574840084,
-          "form": 0.2695892640019226,
-          "current": 0.20472383729463697,
-          "elo": 0.12422477295503953
+          "strength": 0.40278964700172654,
+          "form": 0.26911531465585187,
+          "current": 0.20345948933726274,
+          "elo": 0.1246355490051587
         },
         "stage": 0.692,
         "matchupReliability": 0.296,
-        "currentFormEvidence": 0.476,
-        "currentXgEvidence": 0.51,
+        "currentFormEvidence": 0.471,
+        "currentXgEvidence": 0.504,
         "currentXgSignal": {
           "home": {
             "attack": -0.057,
-            "defense": -0.115,
+            "defense": -0.114,
             "games": 5,
-            "reliability": 0.533
+            "reliability": 0.527
           },
           "away": {
-            "attack": -0.288,
-            "defense": 0.092,
+            "attack": -0.285,
+            "defense": 0.091,
             "games": 5,
-            "reliability": 0.487
+            "reliability": 0.481
           }
         },
         "componentXg": {
@@ -9656,7 +9656,7 @@
             "away": 1.34
           },
           "form": {
-            "home": 1.44,
+            "home": 1.45,
             "away": 1.33
           },
           "current": {
@@ -9706,7 +9706,7 @@
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 78.7
+          "probability": 78.8
         },
         {
           "name": "Over / Under 2.5",
@@ -9716,7 +9716,7 @@
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 67.7
+          "probability": 67.6
         },
         {
           "name": "Both teams to score",
@@ -9731,7 +9731,7 @@
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 53.9
+          "probability": 53.8
         },
         {
           "name": "Away team goals",
@@ -9815,7 +9815,7 @@
         ]
       },
       "xg": {
-        "home": 1.53,
+        "home": 1.52,
         "away": 1.31
       },
       "oneXTwo": {
@@ -9826,21 +9826,21 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.45240224635513043,
-          "form": 0.25212780544594376,
-          "current": 0.1587611580369643,
-          "elo": 0.1367087901619614
+          "strength": 0.4535913315227091,
+          "form": 0.25166626425169536,
+          "current": 0.15767429136802663,
+          "elo": 0.13706811285756892
         },
         "stage": 0.6,
         "matchupReliability": 0.624,
-        "currentFormEvidence": 0.322,
-        "currentXgEvidence": 0.256,
+        "currentFormEvidence": 0.318,
+        "currentXgEvidence": 0.253,
         "currentXgSignal": {
           "home": {
             "attack": 0.011,
-            "defense": -0.106,
+            "defense": -0.105,
             "games": 5,
-            "reliability": 0.512
+            "reliability": 0.506
           },
           "away": {
             "attack": 0,
@@ -9855,11 +9855,11 @@
             "away": 1.31
           },
           "form": {
-            "home": 1.6,
+            "home": 1.59,
             "away": 1.33
           },
           "current": {
-            "home": 1.48,
+            "home": 1.47,
             "away": 1.39
           },
           "elo": {
@@ -9905,7 +9905,7 @@
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 78.2
+          "probability": 78.1
         },
         {
           "name": "Over / Under 2.5",
@@ -9930,7 +9930,7 @@
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 54.9
+          "probability": 55
         },
         {
           "name": "Away team goals",
@@ -10018,34 +10018,34 @@
         "away": 1.04
       },
       "oneXTwo": {
-        "home": 47.9,
+        "home": 47.8,
         "draw": 27.1,
-        "away": 25
+        "away": 25.1
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4053063858833553,
-          "form": 0.2684975499553089,
-          "current": 0.2037188967612093,
-          "elo": 0.12247716740012651
+          "strength": 0.4066947649855538,
+          "form": 0.26798345585838645,
+          "current": 0.20242506559126036,
+          "elo": 0.12289671356479942
         },
         "stage": 0.6,
         "matchupReliability": 0.666,
-        "currentFormEvidence": 0.458,
-        "currentXgEvidence": 0.485,
+        "currentFormEvidence": 0.453,
+        "currentXgEvidence": 0.479,
         "currentXgSignal": {
           "home": {
             "attack": -0.033,
             "defense": 0.071,
             "games": 5,
-            "reliability": 0.52
+            "reliability": 0.514
           },
           "away": {
-            "attack": -0.238,
+            "attack": -0.235,
             "defense": 0.033,
             "games": 5,
-            "reliability": 0.45
+            "reliability": 0.444
           }
         },
         "componentXg": {
@@ -10055,11 +10055,11 @@
           },
           "form": {
             "home": 1.45,
-            "away": 0.83
+            "away": 0.84
           },
           "current": {
             "home": 1.45,
-            "away": 0.91
+            "away": 0.92
           },
           "elo": {
             "home": 1.74,
@@ -10089,27 +10089,27 @@
         {
           "name": "Match result (1X2)",
           "selection": "Home",
-          "probability": 47.9
+          "probability": 47.8
         },
         {
           "name": "Double chance",
           "selection": "1X",
-          "probability": 75
+          "probability": 74.9
         },
         {
           "name": "Draw no bet",
           "selection": "Home",
-          "probability": 65.7
+          "probability": 65.6
         },
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 73.3
+          "probability": 73.4
         },
         {
           "name": "Over / Under 2.5",
           "selection": "Under 2.5",
-          "probability": 52.7
+          "probability": 52.6
         },
         {
           "name": "Over / Under 3.5",
@@ -10119,7 +10119,7 @@
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 51.3
+          "probability": 51.4
         },
         {
           "name": "Correct score",
@@ -10129,12 +10129,12 @@
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 54.9
+          "probability": 54.8
         },
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 64.6
+          "probability": 64.7
         }
       ]
     },
@@ -10217,28 +10217,28 @@
         "away": 1.54
       },
       "oneXTwo": {
-        "home": 36.5,
+        "home": 36.4,
         "draw": 25.4,
         "away": 38.1
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.45015824180907765,
-          "form": 0.2529246158455389,
-          "current": 0.16088645479913716,
-          "elo": 0.13603068754624628
+          "strength": 0.45133422988838945,
+          "form": 0.2524678697033582,
+          "current": 0.15981184789893857,
+          "elo": 0.1363860525093137
         },
         "stage": 0.6,
         "matchupReliability": 0.617,
-        "currentFormEvidence": 0.328,
-        "currentXgEvidence": 0.265,
+        "currentFormEvidence": 0.324,
+        "currentXgEvidence": 0.262,
         "currentXgSignal": {
           "home": {
-            "attack": 0.076,
-            "defense": 0.14,
+            "attack": 0.075,
+            "defense": 0.139,
             "games": 5,
-            "reliability": 0.53
+            "reliability": 0.524
           },
           "away": {
             "attack": 0,
@@ -10416,22 +10416,22 @@
         "away": 1.46
       },
       "oneXTwo": {
-        "home": 36.2,
+        "home": 36.3,
         "draw": 26.2,
-        "away": 37.6
+        "away": 37.5
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4600229478895591,
-          "form": 0.2492721613877284,
-          "current": 0.15169324531334516,
-          "elo": 0.13901164540936736
+          "strength": 0.46123725490035106,
+          "form": 0.24880155519202765,
+          "current": 0.15058260016128824,
+          "elo": 0.13937858974633302
         },
         "stage": 0.6,
         "matchupReliability": 0.617,
-        "currentFormEvidence": 0.299,
-        "currentXgEvidence": 0.232,
+        "currentFormEvidence": 0.295,
+        "currentXgEvidence": 0.229,
         "currentXgSignal": {
           "home": {
             "attack": 0,
@@ -10440,10 +10440,10 @@
             "reliability": 0
           },
           "away": {
-            "attack": 0.118,
+            "attack": 0.117,
             "defense": 0.058,
             "games": 5,
-            "reliability": 0.465
+            "reliability": 0.459
           }
         },
         "componentXg": {
@@ -10456,8 +10456,8 @@
             "away": 1.58
           },
           "current": {
-            "home": 1.39,
-            "away": 1.51
+            "home": 1.4,
+            "away": 1.5
           },
           "elo": {
             "home": 1.49,
@@ -10487,7 +10487,7 @@
         {
           "name": "Match result (1X2)",
           "selection": "Away",
-          "probability": 37.6
+          "probability": 37.5
         },
         {
           "name": "Double chance",
@@ -10497,7 +10497,7 @@
         {
           "name": "Draw no bet",
           "selection": "Away",
-          "probability": 51
+          "probability": 50.8
         },
         {
           "name": "Over / Under 1.5",
@@ -10507,7 +10507,7 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 55.1
+          "probability": 55.2
         },
         {
           "name": "Over / Under 3.5",
@@ -10527,12 +10527,12 @@
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 58.2
+          "probability": 58.1
         },
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 76.8
+          "probability": 76.7
         }
       ]
     },
@@ -10615,22 +10615,22 @@
         "away": 1.49
       },
       "oneXTwo": {
-        "home": 34.3,
+        "home": 34.4,
         "draw": 26.3,
-        "away": 39.4
+        "away": 39.3
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.45918232578918405,
-          "form": 0.24957522930743534,
-          "current": 0.15248482217239626,
-          "elo": 0.13875762273098421
+          "strength": 0.4603940472680906,
+          "form": 0.24910557880553275,
+          "current": 0.15137658816519275,
+          "elo": 0.13912378576118398
         },
         "stage": 0.6,
         "matchupReliability": 0.446,
-        "currentFormEvidence": 0.301,
-        "currentXgEvidence": 0.235,
+        "currentFormEvidence": 0.297,
+        "currentXgEvidence": 0.233,
         "currentXgSignal": {
           "home": {
             "attack": 0,
@@ -10639,10 +10639,10 @@
             "reliability": 0
           },
           "away": {
-            "attack": 0.012,
-            "defense": 0.154,
+            "attack": 0.011,
+            "defense": 0.152,
             "games": 5,
-            "reliability": 0.471
+            "reliability": 0.465
           }
         },
         "componentXg": {
@@ -10686,7 +10686,7 @@
         {
           "name": "Match result (1X2)",
           "selection": "Away",
-          "probability": 39.4
+          "probability": 39.3
         },
         {
           "name": "Double chance",
@@ -10711,7 +10711,7 @@
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 67.8
+          "probability": 67.7
         },
         {
           "name": "Both teams to score",
@@ -10821,15 +10821,15 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.447626187112302,
-          "form": 0.2539460304067958,
-          "current": 0.1631622417415273,
-          "elo": 0.1352655407393748
+          "strength": 0.44878578145825593,
+          "form": 0.2534957731345525,
+          "current": 0.16210249363119789,
+          "elo": 0.1356159517759937
         },
         "stage": 0.6,
         "matchupReliability": 0.46,
-        "currentFormEvidence": 0.338,
-        "currentXgEvidence": 0.27,
+        "currentFormEvidence": 0.334,
+        "currentXgEvidence": 0.267,
         "currentXgSignal": {
           "home": {
             "attack": 0,
@@ -10841,7 +10841,7 @@
             "attack": 0.027,
             "defense": -0.054,
             "games": 5,
-            "reliability": 0.539
+            "reliability": 0.533
           }
         },
         "componentXg": {
@@ -10854,7 +10854,7 @@
             "away": 1.38
           },
           "current": {
-            "home": 1.43,
+            "home": 1.42,
             "away": 1.4
           },
           "elo": {
@@ -11020,14 +11020,14 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5220581291711223,
-          "form": 0.2277307869624927,
-          "current": 0.0924533896723192,
-          "elo": 0.15775769419406582
+          "strength": 0.5228994023259633,
+          "form": 0.2273684209028396,
+          "current": 0.09172026316040512,
+          "elo": 0.1580119136107921
         },
         "stage": 0.6,
         "matchupReliability": 0.574,
-        "currentFormEvidence": 0.163,
+        "currentFormEvidence": 0.16,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -11053,7 +11053,7 @@
             "away": 1.59
           },
           "current": {
-            "home": 1.62,
+            "home": 1.61,
             "away": 1.55
           },
           "elo": {
@@ -11099,7 +11099,7 @@
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 82.7
+          "probability": 82.6
         },
         {
           "name": "Over / Under 2.5",
@@ -11219,15 +11219,15 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.45642608926966555,
-          "form": 0.2506282791685611,
-          "current": 0.15502089983214765,
-          "elo": 0.13792473172962563
+          "strength": 0.4576290025218829,
+          "form": 0.2501618831494523,
+          "current": 0.15392088127537124,
+          "elo": 0.13828823305329355
         },
         "stage": 0.6,
         "matchupReliability": 0.453,
-        "currentFormEvidence": 0.31,
-        "currentXgEvidence": 0.243,
+        "currentFormEvidence": 0.306,
+        "currentXgEvidence": 0.24,
         "currentXgSignal": {
           "home": {
             "attack": 0,
@@ -11237,9 +11237,9 @@
           },
           "away": {
             "attack": 0.038,
-            "defense": -0.109,
+            "defense": -0.108,
             "games": 5,
-            "reliability": 0.486
+            "reliability": 0.48
           }
         },
         "componentXg": {
@@ -11249,7 +11249,7 @@
           },
           "form": {
             "home": 1.69,
-            "away": 1.62
+            "away": 1.61
           },
           "current": {
             "home": 1.62,
@@ -11303,12 +11303,12 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 59.7
+          "probability": 59.6
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 62.7
+          "probability": 62.8
         },
         {
           "name": "Both teams to score",
@@ -11323,12 +11323,12 @@
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 54.7
+          "probability": 54.8
         },
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 79
+          "probability": 78.9
         }
       ]
     },
@@ -11418,14 +11418,14 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5221515005929421,
-          "form": 0.22769056859344772,
-          "current": 0.0923720212554176,
-          "elo": 0.15778590955819266
+          "strength": 0.5229917541499601,
+          "form": 0.22732864171058687,
+          "current": 0.09163978327084003,
+          "elo": 0.15803982086861315
         },
         "stage": 0.6,
         "matchupReliability": 0.574,
-        "currentFormEvidence": 0.163,
+        "currentFormEvidence": 0.16,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -11527,7 +11527,7 @@
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 68.2
+          "probability": 68.3
         }
       ]
     },
@@ -11611,33 +11611,33 @@
       },
       "oneXTwo": {
         "home": 32,
-        "draw": 24.6,
+        "draw": 24.7,
         "away": 43.4
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4086712748468335,
-          "form": 0.267246042719779,
-          "current": 0.2005886989079374,
-          "elo": 0.12349398352544995
+          "strength": 0.41008082686383646,
+          "form": 0.26672433912476684,
+          "current": 0.19927490620192218,
+          "elo": 0.12391992780947447
         },
         "stage": 0.6,
         "matchupReliability": 0.65,
-        "currentFormEvidence": 0.446,
-        "currentXgEvidence": 0.471,
+        "currentFormEvidence": 0.44,
+        "currentXgEvidence": 0.465,
         "currentXgSignal": {
           "home": {
-            "attack": -0.056,
-            "defense": 0.101,
+            "attack": -0.055,
+            "defense": 0.1,
             "games": 5,
-            "reliability": 0.453
+            "reliability": 0.447
           },
           "away": {
-            "attack": 0.236,
-            "defense": -0.028,
+            "attack": 0.233,
+            "defense": -0.027,
             "games": 5,
-            "reliability": 0.489
+            "reliability": 0.483
           }
         },
         "componentXg": {
@@ -11647,7 +11647,7 @@
           },
           "form": {
             "home": 1.57,
-            "away": 1.79
+            "away": 1.78
           },
           "current": {
             "home": 1.49,
@@ -11686,17 +11686,17 @@
         {
           "name": "Double chance",
           "selection": "12",
-          "probability": 75.4
+          "probability": 75.3
         },
         {
           "name": "Draw no bet",
           "selection": "Away",
-          "probability": 57.6
+          "probability": 57.5
         },
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 83
+          "probability": 82.9
         },
         {
           "name": "Over / Under 2.5",
@@ -11726,7 +11726,7 @@
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 82
+          "probability": 81.9
         }
       ]
     },
@@ -11809,21 +11809,21 @@
         "away": 1.34
       },
       "oneXTwo": {
-        "home": 37.8,
+        "home": 37.7,
         "draw": 27.1,
-        "away": 35.1
+        "away": 35.2
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5221365227833349,
-          "form": 0.22769702006502782,
-          "current": 0.09238507365017215,
-          "elo": 0.1577813835014651
+          "strength": 0.5229769378414667,
+          "form": 0.22733502361793337,
+          "current": 0.09165269492563684,
+          "elo": 0.15803534361496308
         },
         "stage": 0.6,
         "matchupReliability": 0.404,
-        "currentFormEvidence": 0.163,
+        "currentFormEvidence": 0.16,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -11845,7 +11845,7 @@
             "away": 1.36
           },
           "form": {
-            "home": 1.43,
+            "home": 1.42,
             "away": 1.33
           },
           "current": {
@@ -11880,7 +11880,7 @@
         {
           "name": "Match result (1X2)",
           "selection": "Home",
-          "probability": 37.8
+          "probability": 37.7
         },
         {
           "name": "Double chance",
@@ -12015,14 +12015,14 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5222831394049469,
-          "form": 0.22763386710793249,
-          "current": 0.09225730476586581,
-          "elo": 0.15782568872125496
+          "strength": 0.5231219704339747,
+          "form": 0.22727255295811735,
+          "current": 0.09152630644164993,
+          "elo": 0.158079170166258
         },
         "stage": 0.6,
         "matchupReliability": 0.574,
-        "currentFormEvidence": 0.162,
+        "currentFormEvidence": 0.16,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -12045,7 +12045,7 @@
           },
           "form": {
             "home": 1.31,
-            "away": 1.77
+            "away": 1.76
           },
           "current": {
             "home": 1.35,
@@ -12089,12 +12089,12 @@
         {
           "name": "Draw no bet",
           "selection": "Away",
-          "probability": 57.4
+          "probability": 57.3
         },
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 80.3
+          "probability": 80.2
         },
         {
           "name": "Over / Under 2.5",
@@ -12124,7 +12124,7 @@
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 80
+          "probability": 79.9
         }
       ]
     },
@@ -12214,21 +12214,21 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4513894450158725,
-          "form": 0.25248745821031937,
-          "current": 0.1597203591278982,
-          "elo": 0.13640273764590988
+          "strength": 0.45257169076223286,
+          "form": 0.25202851310222857,
+          "current": 0.15863980255873716,
+          "elo": 0.13675999357680144
         },
         "stage": 0.6,
         "matchupReliability": 0.624,
-        "currentFormEvidence": 0.325,
-        "currentXgEvidence": 0.26,
+        "currentFormEvidence": 0.321,
+        "currentXgEvidence": 0.257,
         "currentXgSignal": {
           "home": {
             "attack": -0.033,
             "defense": 0.071,
             "games": 5,
-            "reliability": 0.52
+            "reliability": 0.514
           },
           "away": {
             "attack": 0,
@@ -12248,7 +12248,7 @@
           },
           "current": {
             "home": 1.32,
-            "away": 1.39
+            "away": 1.4
           },
           "elo": {
             "home": 1.35,
@@ -12293,7 +12293,7 @@
         {
           "name": "Over / Under 1.5",
           "selection": "Over 1.5",
-          "probability": 77.8
+          "probability": 77.9
         },
         {
           "name": "Over / Under 2.5",
@@ -12406,34 +12406,34 @@
         "away": 1.58
       },
       "oneXTwo": {
-        "home": 33.2,
-        "draw": 25.6,
+        "home": 33.1,
+        "draw": 25.7,
         "away": 41.2
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.40016613675217516,
-          "form": 0.27035627508677784,
-          "current": 0.2085537225968779,
-          "elo": 0.12092386556416902
+          "strength": 0.40152817576089567,
+          "form": 0.2698515446365024,
+          "current": 0.20728482743262858,
+          "elo": 0.12133545216997339
         },
         "stage": 0.6,
         "matchupReliability": 0.659,
-        "currentFormEvidence": 0.477,
-        "currentXgEvidence": 0.51,
+        "currentFormEvidence": 0.471,
+        "currentXgEvidence": 0.504,
         "currentXgSignal": {
           "home": {
-            "attack": 0.076,
-            "defense": 0.14,
+            "attack": 0.075,
+            "defense": 0.139,
             "games": 5,
-            "reliability": 0.53
+            "reliability": 0.524
           },
           "away": {
-            "attack": 0.236,
-            "defense": -0.028,
+            "attack": 0.233,
+            "defense": -0.027,
             "games": 5,
-            "reliability": 0.489
+            "reliability": 0.483
           }
         },
         "componentXg": {
@@ -12482,7 +12482,7 @@
         {
           "name": "Double chance",
           "selection": "12",
-          "probability": 74.4
+          "probability": 74.3
         },
         {
           "name": "Draw no bet",
@@ -12497,17 +12497,17 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 57.2
+          "probability": 57.1
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 65.2
+          "probability": 65.3
         },
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 60.5
+          "probability": 60.4
         },
         {
           "name": "Correct score",
@@ -12607,20 +12607,20 @@
       "oneXTwo": {
         "home": 34,
         "draw": 26.6,
-        "away": 39.5
+        "away": 39.4
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4591476110529318,
-          "form": 0.24959057819872946,
-          "current": 0.15251467826056628,
-          "elo": 0.13874713248777237
+          "strength": 0.4603596395968183,
+          "form": 0.2491207869897637,
+          "current": 0.15140618510527457,
+          "elo": 0.1391133883081434
         },
         "stage": 0.6,
         "matchupReliability": 0.446,
-        "currentFormEvidence": 0.301,
-        "currentXgEvidence": 0.235,
+        "currentFormEvidence": 0.297,
+        "currentXgEvidence": 0.233,
         "currentXgSignal": {
           "home": {
             "attack": 0,
@@ -12629,10 +12629,10 @@
             "reliability": 0
           },
           "away": {
-            "attack": 0.012,
-            "defense": 0.154,
+            "attack": 0.011,
+            "defense": 0.152,
             "games": 5,
-            "reliability": 0.471
+            "reliability": 0.465
           }
         },
         "componentXg": {
@@ -12676,7 +12676,7 @@
         {
           "name": "Match result (1X2)",
           "selection": "Away",
-          "probability": 39.5
+          "probability": 39.4
         },
         {
           "name": "Double chance",
@@ -12716,7 +12716,7 @@
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 61
+          "probability": 60.9
         },
         {
           "name": "Away team goals",
@@ -12806,19 +12806,19 @@
       "oneXTwo": {
         "home": 47.3,
         "draw": 25.6,
-        "away": 27.1
+        "away": 27.2
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.5222568891000686,
-          "form": 0.22764517404134482,
-          "current": 0.09228018056350805,
-          "elo": 0.1578177562950785
+          "strength": 0.5230960042430318,
+          "form": 0.22728373751362357,
+          "current": 0.09154893464853393,
+          "elo": 0.15807132359481074
         },
         "stage": 0.6,
         "matchupReliability": 0.574,
-        "currentFormEvidence": 0.162,
+        "currentFormEvidence": 0.16,
         "currentXgEvidence": 0,
         "currentXgSignal": {
           "home": {
@@ -13005,20 +13005,20 @@
       "oneXTwo": {
         "home": 53.3,
         "draw": 24.7,
-        "away": 22
+        "away": 22.1
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.46130368367755603,
-          "form": 0.24886956967504195,
-          "current": 0.1504280831772163,
-          "elo": 0.13939866347018562
+          "strength": 0.462524715505207,
+          "form": 0.24839625422161313,
+          "current": 0.149311390332934,
+          "elo": 0.1397676399402458
         },
         "stage": 0.6,
         "matchupReliability": 0.617,
-        "currentFormEvidence": 0.297,
-        "currentXgEvidence": 0.225,
+        "currentFormEvidence": 0.293,
+        "currentXgEvidence": 0.222,
         "currentXgSignal": {
           "home": {
             "attack": 0,
@@ -13027,10 +13027,10 @@
             "reliability": 0
           },
           "away": {
-            "attack": -0.238,
+            "attack": -0.235,
             "defense": 0.033,
             "games": 5,
-            "reliability": 0.45
+            "reliability": 0.444
           }
         },
         "componentXg": {
@@ -13040,11 +13040,11 @@
           },
           "form": {
             "home": 1.76,
-            "away": 0.9
+            "away": 0.91
           },
           "current": {
             "home": 1.75,
-            "away": 0.97
+            "away": 0.98
           },
           "elo": {
             "home": 1.92,
@@ -13079,12 +13079,12 @@
         {
           "name": "Double chance",
           "selection": "1X",
-          "probability": 78
+          "probability": 77.9
         },
         {
           "name": "Draw no bet",
           "selection": "Home",
-          "probability": 70.8
+          "probability": 70.7
         },
         {
           "name": "Over / Under 1.5",
@@ -13104,7 +13104,7 @@
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 55.1
+          "probability": 55.2
         },
         {
           "name": "Correct score",
@@ -13119,7 +13119,7 @@
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
-          "probability": 65.6
+          "probability": 65.7
         }
       ]
     },
@@ -13203,33 +13203,33 @@
       },
       "oneXTwo": {
         "home": 40.2,
-        "draw": 25,
+        "draw": 24.9,
         "away": 34.8
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4117653259577859,
-          "form": 0.2660873312742667,
-          "current": 0.19771838602455813,
-          "elo": 0.12442895674338914
+          "strength": 0.4131902173971402,
+          "form": 0.26556010649102646,
+          "current": 0.19639013975405084,
+          "elo": 0.12485953635778245
         },
         "stage": 0.6,
         "matchupReliability": 0.65,
-        "currentFormEvidence": 0.434,
-        "currentXgEvidence": 0.459,
+        "currentFormEvidence": 0.429,
+        "currentXgEvidence": 0.453,
         "currentXgSignal": {
           "home": {
-            "attack": -0.056,
-            "defense": 0.101,
+            "attack": -0.055,
+            "defense": 0.1,
             "games": 5,
-            "reliability": 0.453
+            "reliability": 0.447
           },
           "away": {
-            "attack": 0.118,
+            "attack": 0.117,
             "defense": 0.058,
             "games": 5,
-            "reliability": 0.465
+            "reliability": 0.459
           }
         },
         "componentXg": {
@@ -13278,7 +13278,7 @@
         {
           "name": "Double chance",
           "selection": "12",
-          "probability": 75
+          "probability": 75.1
         },
         {
           "name": "Draw no bet",
@@ -13298,12 +13298,12 @@
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 61.8
+          "probability": 61.7
         },
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 63.1
+          "probability": 63.2
         },
         {
           "name": "Correct score",
@@ -13408,27 +13408,27 @@
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.39537861275583774,
-          "form": 0.2722335830933632,
-          "current": 0.21291065247605848,
-          "elo": 0.11947715167474048
+          "strength": 0.39671015423657824,
+          "form": 0.2717402245745685,
+          "current": 0.2116700987780055,
+          "elo": 0.11987952241084776
         },
         "stage": 0.6,
         "matchupReliability": 0.68,
-        "currentFormEvidence": 0.497,
-        "currentXgEvidence": 0.525,
+        "currentFormEvidence": 0.492,
+        "currentXgEvidence": 0.519,
         "currentXgSignal": {
           "home": {
             "attack": 0.011,
-            "defense": -0.106,
+            "defense": -0.105,
             "games": 5,
-            "reliability": 0.512
+            "reliability": 0.506
           },
           "away": {
             "attack": 0.027,
             "defense": -0.054,
             "games": 5,
-            "reliability": 0.539
+            "reliability": 0.533
           }
         },
         "componentXg": {
@@ -13437,12 +13437,12 @@
             "away": 1.37
           },
           "form": {
-            "home": 1.59,
+            "home": 1.58,
             "away": 1.38
           },
           "current": {
             "home": 1.57,
-            "away": 1.44
+            "away": 1.43
           },
           "elo": {
             "home": 1.66,
@@ -13497,7 +13497,7 @@
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 66.4
+          "probability": 66.5
         },
         {
           "name": "Both teams to score",
@@ -13600,22 +13600,22 @@
         "away": 1.58
       },
       "oneXTwo": {
-        "home": 37.4,
+        "home": 37.3,
         "draw": 24.9,
         "away": 37.7
       },
       "confidence": "Early-season model",
       "model": {
         "weights": {
-          "strength": 0.4564603936784335,
-          "form": 0.25061309925442304,
-          "current": 0.15499140908876965,
-          "elo": 0.1379350979783737
+          "strength": 0.4576630032083705,
+          "form": 0.25014684253055863,
+          "current": 0.15389164673908964,
+          "elo": 0.1382985075219812
         },
         "stage": 0.6,
         "matchupReliability": 0.453,
-        "currentFormEvidence": 0.31,
-        "currentXgEvidence": 0.243,
+        "currentFormEvidence": 0.306,
+        "currentXgEvidence": 0.24,
         "currentXgSignal": {
           "home": {
             "attack": 0,
@@ -13625,9 +13625,9 @@
           },
           "away": {
             "attack": 0.038,
-            "defense": -0.109,
+            "defense": -0.108,
             "games": 5,
-            "reliability": 0.486
+            "reliability": 0.48
           }
         },
         "componentXg": {
@@ -13640,8 +13640,8 @@
             "away": 1.6
           },
           "current": {
-            "home": 1.68,
-            "away": 1.63
+            "home": 1.67,
+            "away": 1.62
           },
           "elo": {
             "home": 1.41,
@@ -13681,7 +13681,7 @@
         {
           "name": "Draw no bet",
           "selection": "Away",
-          "probability": 50.2
+          "probability": 50.3
         },
         {
           "name": "Over / Under 1.5",
@@ -13691,17 +13691,17 @@
         {
           "name": "Over / Under 2.5",
           "selection": "Over 2.5",
-          "probability": 60.9
+          "probability": 60.8
         },
         {
           "name": "Over / Under 3.5",
           "selection": "Under 3.5",
-          "probability": 61.4
+          "probability": 61.5
         },
         {
           "name": "Both teams to score",
           "selection": "Yes",
-          "probability": 63.5
+          "probability": 63.4
         },
         {
           "name": "Correct score",
@@ -13711,12 +13711,211 @@
         {
           "name": "Home team goals",
           "selection": "Under 1.5",
-          "probability": 53.5
+          "probability": 53.6
         },
         {
           "name": "Away team goals",
           "selection": "Over 0.5",
           "probability": 79.3
+        }
+      ]
+    },
+    {
+      "id": "pl-2027-01-01-leeds-united-fc-everton-fc",
+      "league": "Premier League",
+      "leagueId": "PL",
+      "date": "2027-01-01",
+      "time": "20:00",
+      "home": "Leeds United FC",
+      "away": "Everton FC",
+      "form": {
+        "home": [
+          {
+            "result": "W",
+            "date": "2026-08-22",
+            "opponent": "Nottingham Forest FC",
+            "score": "1–0"
+          },
+          {
+            "result": "D",
+            "date": "2026-08-30",
+            "opponent": "Brentford FC",
+            "score": "1–1"
+          },
+          {
+            "result": "D",
+            "date": "2026-09-05",
+            "opponent": "Brighton & Hove Albion FC",
+            "score": "1–1"
+          },
+          {
+            "result": "W",
+            "date": "2026-09-14",
+            "opponent": "Newcastle United FC",
+            "score": "4–1"
+          },
+          {
+            "result": "D",
+            "date": "2026-09-20",
+            "opponent": "Crystal Palace FC",
+            "score": "0–0"
+          }
+        ],
+        "away": [
+          {
+            "result": "L",
+            "date": "2026-10-17",
+            "opponent": "Chelsea FC",
+            "score": "0–2"
+          },
+          {
+            "result": "L",
+            "date": "2026-10-24",
+            "opponent": "Arsenal FC",
+            "score": "0–2"
+          },
+          {
+            "result": "D",
+            "date": "2026-11-28",
+            "opponent": "Liverpool FC",
+            "score": "1–1"
+          },
+          {
+            "result": "L",
+            "date": "2026-12-02",
+            "opponent": "Aston Villa FC",
+            "score": "1–2"
+          },
+          {
+            "result": "D",
+            "date": "2026-12-05",
+            "opponent": "Fulham FC",
+            "score": "2–2"
+          }
+        ]
+      },
+      "xg": {
+        "home": 1.56,
+        "away": 1.06
+      },
+      "oneXTwo": {
+        "home": 48.1,
+        "draw": 26.7,
+        "away": 25.2
+      },
+      "confidence": "Early-season model",
+      "model": {
+        "weights": {
+          "strength": 0.45244032607717144,
+          "form": 0.25208673142703303,
+          "current": 0.15875264524523777,
+          "elo": 0.13672029725055762
+        },
+        "stage": 0.6,
+        "matchupReliability": 0.624,
+        "currentFormEvidence": 0.322,
+        "currentXgEvidence": 0.257,
+        "currentXgSignal": {
+          "home": {
+            "attack": 0,
+            "defense": 0,
+            "games": 0,
+            "reliability": 0
+          },
+          "away": {
+            "attack": -0.033,
+            "defense": 0.071,
+            "games": 5,
+            "reliability": 0.514
+          }
+        },
+        "componentXg": {
+          "strength": {
+            "home": 1.58,
+            "away": 1.08
+          },
+          "form": {
+            "home": 1.4,
+            "away": 1.06
+          },
+          "current": {
+            "home": 1.48,
+            "away": 1.02
+          },
+          "elo": {
+            "home": 1.86,
+            "away": 1.06
+          }
+        },
+        "restDays": {
+          "home": 14,
+          "away": 14,
+          "homeFatigue": 0,
+          "awayFatigue": 0,
+          "homeMatches21": 0,
+          "awayMatches21": 0
+        },
+        "marketCalibration": {
+          "available": false,
+          "weight": 0
+        },
+        "validation": {
+          "matches": 47,
+          "brier": 0.227,
+          "logLoss": 1.119,
+          "ece": 0.122
+        }
+      },
+      "markets": [
+        {
+          "name": "Match result (1X2)",
+          "selection": "Home",
+          "probability": 48.1
+        },
+        {
+          "name": "Double chance",
+          "selection": "1X",
+          "probability": 74.8
+        },
+        {
+          "name": "Draw no bet",
+          "selection": "Home",
+          "probability": 65.7
+        },
+        {
+          "name": "Over / Under 1.5",
+          "selection": "Over 1.5",
+          "probability": 74.4
+        },
+        {
+          "name": "Over / Under 2.5",
+          "selection": "Under 2.5",
+          "probability": 51.3
+        },
+        {
+          "name": "Over / Under 3.5",
+          "selection": "Under 3.5",
+          "probability": 73.1
+        },
+        {
+          "name": "Both teams to score",
+          "selection": "Yes",
+          "probability": 52.4
+        },
+        {
+          "name": "Correct score",
+          "selection": "1-1",
+          "probability": 12.8
+        },
+        {
+          "name": "Home team goals",
+          "selection": "Under 1.5",
+          "probability": 53.8
+        },
+        {
+          "name": "Away team goals",
+          "selection": "Over 0.5",
+          "probability": 65.5
         }
       ]
     }
